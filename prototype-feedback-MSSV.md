@@ -1,96 +1,24 @@
-# PROTOTYPE FEEDBACK
+## Phiếu Ghi Nhận Phản Hồi Cá Nhân (Prototype Feedback Note)
 
-## 1. Thông tin phiên thử nghiệm
+*Mỗi thành viên trong nhóm bắt buộc phải tự tay hoàn thành một bản này cho phiên kiểm thử do chính mình điều phối:*
 
-- **Người điều phối:** [Họ tên]
-- **Mã học viên:** [Mã học viên]
-- **Người tham gia:** [Tên hoặc mã người tham gia]
-- **Ngày thử nghiệm:** [DD/MM/YYYY]
-- **Thời lượng:** [Số phút]
+**Họ tên người phỏng vấn:** ……………………………………………. · **Tester / Bối cảnh:** …………………………………………….
 
-## 2. Nhiệm vụ thử nghiệm
+| **Tiêu điểm quan sát hành vi** | **Ghi chép chi tiết hành vi thực tế (Fact-First)** |
+| --- | --- |
+| **First Action (Hành động đầu tiên):** Tester bấm vào đâu, nhìn vào đâu đầu tiên? | ……………………………………………………………………………………………………………… |
+| **Hesitation (Điểm do dự, dừng lại hoặc hiểu sai):** Chỗ nào khiến tester lúng túng hoặc hiểu lầm? | …………………………………………………………………………………………………………………… |
+| **Evidence Checking (Minh chứng được đọc hay bỏ qua):** Tester có kiểm tra nguồn trích dẫn / cảnh báo không? | ………………………………………………………………………………………………………………………. |
+| **Control & Recovery (Cách sửa sai hoặc lấy lại quyền kiểm soát):** Tester dùng nút nào để khắc phục khi thấy kết quả chưa ưng ý? | ………………………………………………………………………………………………………………………. |
+| **Selected Option (Phương án được tester lựa chọn):** | **Option [ A / B / C ]** |
+| **Trade-offs (Lý do chọn và sự đánh đổi chấp nhận):** Tester sẵn sàng hy sinh điều gì để chọn phương án này? | ………………………………………………………………………………………………………………………. |
+| **Counter-evidence (Dữ kiện đi ngược lại kỳ vọng ban đầu của nhóm):** Có phát hiện nào bất ngờ làm nhóm ‘vỡ mộng’? | ………………………………………………………………………………………………………………………. |
 
-Người tham gia được yêu cầu sử dụng ba prototype A/B/C để xử lý các ghi chú có chứa công việc cần thực hiện.
+## Bóc tách 4 Tầng Tư Duy Sư Phạm (The 4 Cognitive Layers)
 
-**Dữ liệu đầu vào:**
+Sau khi phiên test kết thúc, hãy phân loại ghi chép thành 4 tầng rõ rệt:
 
-[Liệt kê ghi chú mẫu đã sử dụng.]
-
-## 3. Quan sát theo từng Option
-
-### Option A – User-led
-
-**OBSERVED – Điều quan sát được**
-
-- [Hành động thực tế của người tham gia.]
-- [Thời điểm người tham gia dừng lại hoặc gặp khó khăn.]
-- [Câu nói nguyên văn.]
-
-**INTERPRETED – Diễn giải**
-
-- [Nhận định của người điều phối.]
-
-**DECIDED – Quyết định**
-
-- [Điểm cần giữ hoặc thay đổi.]
-
-### Option B – Co-creation
-
-**OBSERVED**
-
-- [Hành động thực tế.]
-- [Câu nói nguyên văn.]
-
-**INTERPRETED**
-
-- [Nhận định.]
-
-**DECIDED**
-
-- [Điểm cần giữ hoặc thay đổi.]
-
-### Option C – AI-initiated
-
-**OBSERVED**
-
-- [Hành động thực tế.]
-- [Câu nói nguyên văn.]
-
-**INTERPRETED**
-
-- [Nhận định.]
-
-**DECIDED**
-
-- [Điểm cần giữ hoặc thay đổi.]
-
-## 4. So sánh sau trải nghiệm
-
-| Tiêu chí | Option A | Option B | Option C |
-|---|---|---|---|
-| Dễ hiểu | [Nhận xét] | [Nhận xét] | [Nhận xét] |
-| Dễ thao tác | [Nhận xét] | [Nhận xét] | [Nhận xét] |
-| Mức độ tin tưởng AI | [Nhận xét] | [Nhận xét] | [Nhận xét] |
-| Quyền kiểm soát | [Nhận xét] | [Nhận xét] | [Nhận xét] |
-| Khả năng sử dụng thực tế | [Nhận xét] | [Nhận xét] | [Nhận xét] |
-
-## 5. Feedback đáng chú ý
-
-**Câu nói nguyên văn:**
-
-> "[Ghi lại câu nói đáng chú ý của người tham gia.]"
-
-**Hành vi đáng chú ý:**
-
-[Hành vi có thể ảnh hưởng đến quyết định thiết kế.]
-
-## 6. Điều chưa được xác thực
-
-- [Giả thuyết chưa đủ bằng chứng.]
-- [Câu hỏi cần thử nghiệm thêm.]
-
-## 7. Kết luận phiên thử
-
-- **Option được người tham gia đánh giá cao:** [A/B/C]
-- **Vấn đề lớn nhất:** [Mô tả]
-- **Đề xuất thay đổi:** [Mô tả]
+- 1. **OBSERVED (Quan sát khách quan thuần túy):** Người dùng đã thực sự nói câu gì (nguyên văn) hoặc đã thực hiện thao tác bấm nào trên màn hình? Tuyệt đối không thêm thắt suy đoán vào đây.
+- 2. **INTERPRETED (Diễn giải nhận định của người làm sản phẩm):** Nhóm suy đoán hành vi hoặc câu nói đó của người dùng có thể bắt nguồn từ nguyên nhân tâm lý, rào cản nhận thức hay kỳ vọng nào?
+- 3. **DECIDED — NEXT CHANGE (Quyết định hành động cụ thể cho vòng sau):** Từ phát hiện trên, nhóm quyết định sẽ sửa đổi nút bấm nào, kết hợp cơ chế nào, loại bỏ option nào hay cần thử nghiệm thêm điều gì ở phiên bản tiếp theo?
+- 4. **STILL UNPROVEN (Điều vẫn chưa thể chứng minh):** Điểm mấu chốt nào vẫn chưa đủ dữ liệu để khẳng định chắc chắn chỉ sau một người thử nghiệm?
