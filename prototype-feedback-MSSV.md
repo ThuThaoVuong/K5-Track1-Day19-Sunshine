@@ -6,13 +6,13 @@
 
 | **Tiêu điểm quan sát hành vi** | **Ghi chép chi tiết hành vi thực tế (Fact-First)** |
 | --- | --- |
-| **First Action (Hành động đầu tiên):** Tester bấm vào đâu, nhìn vào đâu đầu tiên? | ……………………………………………………………………………………………………………… |
-| **Hesitation (Điểm do dự, dừng lại hoặc hiểu sai):** Chỗ nào khiến tester lúng túng hoặc hiểu lầm? | …………………………………………………………………………………………………………………… |
-| **Evidence Checking (Minh chứng được đọc hay bỏ qua):** Tester có kiểm tra nguồn trích dẫn / cảnh báo không? | ………………………………………………………………………………………………………………………. |
-| **Control & Recovery (Cách sửa sai hoặc lấy lại quyền kiểm soát):** Tester dùng nút nào để khắc phục khi thấy kết quả chưa ưng ý? | ………………………………………………………………………………………………………………………. |
+| **First Action (Hành động đầu tiên):** Tester bấm vào đâu, nhìn vào đâu đầu tiên? |  |
+| **Hesitation (Điểm do dự, dừng lại hoặc hiểu sai):** Chỗ nào khiến tester lúng túng hoặc hiểu lầm? |  |
+| **Evidence Checking (Minh chứng được đọc hay bỏ qua):** Tester có kiểm tra nguồn trích dẫn / cảnh báo không? | |
+| **Control & Recovery (Cách sửa sai hoặc lấy lại quyền kiểm soát):** Tester dùng nút nào để khắc phục khi thấy kết quả chưa ưng ý? | |
 | **Selected Option (Phương án được tester lựa chọn):** | **Option [ A / B / C ]** |
-| **Trade-offs (Lý do chọn và sự đánh đổi chấp nhận):** Tester sẵn sàng hy sinh điều gì để chọn phương án này? | ………………………………………………………………………………………………………………………. |
-| **Counter-evidence (Dữ kiện đi ngược lại kỳ vọng ban đầu của nhóm):** Có phát hiện nào bất ngờ làm nhóm ‘vỡ mộng’? | ………………………………………………………………………………………………………………………. |
+| **Trade-offs (Lý do chọn và sự đánh đổi chấp nhận):** Tester sẵn sàng hy sinh điều gì để chọn phương án này? |  |
+| **Counter-evidence (Dữ kiện đi ngược lại kỳ vọng ban đầu của nhóm):** Có phát hiện nào bất ngờ làm nhóm ‘vỡ mộng’? | |
 
 ## Bóc tách 4 Tầng Tư Duy Sư Phạm (The 4 Cognitive Layers)
 

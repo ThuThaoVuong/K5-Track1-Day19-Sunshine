@@ -88,14 +88,14 @@ Human–AI Decision Table đầy đủ: [design sheet §3](three-option-design-s
 
 ### 5.1 Phiên do từng người dẫn
 
-**Phiên 1 — Dương dẫn · Tester: P1 · Thứ tự: A → B → C** · [Feedback Note](feedback/2A202604087-feedback-note.md)
+**Phiên 1 — Dương dẫn · Tester: P1 · Thứ tự: A → B → C** · 
 - **Câu xác thực bối cảnh, tester trả lời:** …
 - **Observed:** …
 - **Interpreted:** …
 - **Option chọn và đánh đổi:** …
 - **Counter-evidence:** …
 
-**Phiên 2 — Thảo dẫn · Tester: P2 (2A202603772) · Thứ tự: B → C → A** · [Feedback Note](feedback/2A202603966-feedback-note.md)
+**Phiên 2 — Thảo dẫn · Tester: P2 (2A202603772) · Thứ tự: B → C → A** · 
 - **Câu xác thực bối cảnh, tester trả lời:** …
 - **Observed:** …
 - **Interpreted:** …
@@ -134,8 +134,9 @@ Bản đầy đủ: [ai-support-log.md](ai-support-log.md) (Công cụ · Mục 
 | Claude | Nguyễn Ánh Dương | Rà soát repo Day 17: chỉ ra Problem Hypothesis chưa cập nhật sang Pain B, lỗi đặt tên P1/P2/P01, ghi nhầm mã người phỏng vấn | … |
 | Claude | Nguyễn Ánh Dương | Gợi ý 3 cơ chế Người – AI từ Parking Lot; soạn nháp design sheet Chặng 1–3, 5 | … *(câu chữ, quyết định Act/Ask nhóm đã đổi)* |
 | Claude | Nguyễn Ánh Dương | Sinh 7 ghi chú mẫu và canned AI output ("Vì sao", độ chắc) | … |
-| Claude | Nguyễn Ánh Dương | Viết HTML/CSS/JS cho 3 prototype và chạy kiểm thử tự động các luồng | Bản đầu có lỗi: Option A hiện giờ do AI đoán dù A "không có AI"; B bị lỗi khi thêm ghi chú bị bỏ qua; C chỉ Hoàn tác được, chưa Đổi ngày. Đã phát hiện khi rà luồng và sửa. … |
-| … | Vương Thu Thảo | … | … |
+| Claude | Nguyễn Ánh Dương | Viết HTML/CSS/JS cho prototype A, C và chạy kiểm thử tự động các luồng | Bản đầu có lỗi: Option A hiện giờ do AI đoán dù A "không có AI"; C chỉ Hoàn tác được, chưa Đổi ngày. Đã phát hiện khi rà luồng và sửa. |
+| ChatGPT | Vương Thu Thảo | Dựng khung repo | Dựng chưa đúng các yêu cầu đề bài, nhóm phải tự sửa theo đúng khung mẫu đề bài cho|
+| Claude | Vương Thu Thảo | Viết HTML/CSS/JS cho prototype B, C và chạy kiểm thử tự động các luồng | Option B bị lỗi khi thêm ghi chú bị bỏ qua |
 
 ---
 
