@@ -56,17 +56,29 @@ Human–AI Decision Table đầy đủ: [design sheet §3](three-option-design-s
 
 > Mỗi người **tự viết** đoạn của mình (quy tắc lab: không dùng AI viết thay phần đóng góp cá nhân). Đề tính cho nhóm 3 người; Sunshine có 2 người nên mỗi người phụ trách thêm một phần của option thứ ba — ghi rõ ở đây.
 
+**Bảng phân công** (Option C chia đôi theo hai nửa của cơ chế: *AI tự đặt nhắc* và *người dùng giám sát*):
+
+| Hạng mục | Nguyễn Ánh Dương | Vương Thu Thảo |
+|---|---|---|
+| Option chính | **A — Tự xem lại cuối ngày** | **B — AI soạn nháp, bạn duyệt** |
+| Nửa Option C | Phần **AI tự làm**: 21:30 tự chạy, tự đặt nhắc cho việc khá chắc, thông báo tóm tắt, nút **Hoàn tác** / **Đổi ngày** | Phần **người giám sát**: hàng đợi "Cần bạn xem" cho việc mơ hồ, hiển thị độ chắc + trích ghi chú gốc, luồng xử lý từng việc |
+| Human–AI Decision Table | Trụ cột 1 — Expectation · Trụ cột 4 — Control & Recovery (cho cả A/B/C) | Trụ cột 2 — Role & Agency · Trụ cột 3 — Evidence & Uncertainty (cho cả A/B/C) |
+| Chung cho cả nhóm | 7 ghi chú mẫu (fixture), panel Shift+F, nút reset, bản gộp A → B → C | Canned AI output (câu "Vì sao", độ chắc), kịch bản test §5, câu hỏi so sánh |
+| Kiểm thử | Dẫn Phiên 1 với P1 (A → B → C), viết Feedback Note của mình | Dẫn Phiên 2 với P2 (B → C → A), viết Feedback Note của mình |
+| Bấm thử chéo | Option B + nửa C của Thảo | Option A + nửa C của Dương |
+| Tổng hợp | README mục 3, đối chiếu Quality Gates | README mục 5.2–5.3 (pattern, Next Change, Still Unproven) |
+
 ### Nguyễn Ánh Dương — 2A202604087
-- **Option phụ trách:** …
-- **Đóng góp vào Human–AI Decision Table:** … *(trụ cột / option nào, quyết định nào là của mình)*
-- **Phần việc khác:** … *(ví dụ: fixture dữ liệu, ghi chú điều phối, dẫn phiên test với P1)*
-- **Hỗ trợ đồng đội:** … *(ví dụ: bấm thử chéo option của Thảo, phát hiện lỗi gì)*
+- **Option phụ trách:** Option A; nửa "AI tự đặt nhắc + Hoàn tác / Đổi ngày" của Option C
+- **Đóng góp vào Human–AI Decision Table:** Trụ cột 1 (Expectation) và Trụ cột 4 (Control & Recovery) — thêm dòng "AI chỉ nhắc, không tự chuyển tiền" cho Option C; thêm nút **Khôi phục tất cả** đi kèm Hoàn tác tất cả
+- **Phần việc khác:** fixture 7 ghi chú, panel Shift+F, reset, bản gộp; dẫn Phiên 1 với P1 — …
+- **Hỗ trợ đồng đội:** bấm thử chéo Option B và nửa C của Thảo 
 
 ### Vương Thu Thảo — 2A202603966
-- **Option phụ trách:** …
-- **Đóng góp vào Human–AI Decision Table:** …
-- **Phần việc khác:** … *(ví dụ: dẫn phiên test với P2)*
-- **Hỗ trợ đồng đội:** …
+- **Option phụ trách:** Option B; nửa "Cần bạn xem + độ chắc / ghi chú gốc" của Option C
+- **Đóng góp vào Human–AI Decision Table:** Trụ cột 2 (Role & Agency) và Trụ cột 3 (Evidence & Uncertainty) — việc có độ chắc Thấp thì Option C phải hỏi (đưa vào "Cần bạn xem"), không tự đặt nhắc
+- **Phần việc khác:** canned AI output, kịch bản test; dẫn Phiên 2 với P2 — …
+- **Hỗ trợ đồng đội:** bấm thử chéo Option A và nửa C của Dương 
 
 ---
 
