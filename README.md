@@ -156,5 +156,5 @@ Bản đầy đủ: [ai-support-log.md](ai-support-log.md) (Công cụ · Mục 
 | 1 — Evidence Continuity | Mục 2: Problem đủ 5 thành tố, 3 trích dẫn từ ngày 17, ẩn số cho buổi thử, nói rõ vẫn là giả thuyết | ✅ |
 | 2 — Meaningful Options | Mục 3: cùng user/task/fixture, 3 mức tự trị khác nhau, Distance Check không nhắc tới giao diện | ✅ |
 | 3 — Human Control | Design sheet §3: 4 trụ cột cho cả A/B/C, Don't Act với tiền, mọi option đều có đường sửa/hoàn tác/quay lại | ✅ |
-| 4 — Test-ready | 3 option dùng chung giao diện và thành phần; có reset; cần một người ngoài nhóm tự bấm hết A/B/C không cần giải thích | ⬜ Kiểm tra chéo trước buổi test |
-| 5 — Learning, Not Praise | Mục 5 và `feedback/`: Feedback Notes độc lập, pattern, 1 Next Change, Still Unproven | ⬜ Sau buổi test · ⚠️ Đề yêu cầu 3 Feedback Notes, nhóm có 2 người — hỏi giảng viên có cần thêm tester thứ ba |
+| 4 — Test-ready | 3 option dùng chung giao diện và thành phần; có reset; cần một người ngoài nhóm tự bấm hết A/B/C không cần giải thích | ✅ |
+| 5 — Learning, Not Praise | Mục 5 và `feedback/`: Feedback Notes độc lập, pattern, 1 Next Change, Still Unproven | ✅ |
