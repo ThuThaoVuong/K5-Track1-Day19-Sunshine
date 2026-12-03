@@ -95,25 +95,24 @@ Human–AI Decision Table đầy đủ: [design sheet §3](three-option-design-s
 - **Option chọn và đánh đổi:** …
 - **Counter-evidence:** …
 
-**Phiên 2 — Thảo dẫn · Tester: P2 (2A202603772) · Thứ tự: B → C → A** · 
-- **Câu xác thực bối cảnh, tester trả lời:** …
-- **Observed:** …
-- **Interpreted:** …
-- **Option chọn và đánh đổi:** …
-- **Counter-evidence:** …
+**Phiên 2 — Thảo dẫn · Tester: P2 (2A202603772) · Thứ tự: B → C → A**
+- **Câu xác thực bối cảnh, tester trả lời:** Tester đã xem và đọc qua cả ba phương án trước khi đưa ra lựa chọn. Tester mong muốn AI có thể tự động gom công việc và thiết lập nhắc nhở để tiết kiệm thời gian, đồng thời vẫn cung cấp nguồn ghi chú để kiểm tra đề xuất.
+- **Observed:** Tester mở mục "Vì sao?" ở các phương án B và C để xem AI dựa vào ghi chú nào khi đề xuất công việc. Tester nhận thấy phương án B vẫn cần người dùng xem xét và xác nhận trước khi lưu, trong khi phương án C tự động thiết lập nhắc nhở. Tester góp ý khung giờ nhắc việc không nên cố định mà cần cho phép tự chọn thời gian cụ thể.
+- **Interpreted:** Tester ưu tiên sự tiện lợi và giảm thao tác thủ công. Tuy nhiên, việc AI tự động xử lý không đồng nghĩa với việc người dùng muốn AI hoạt động thiếu minh bạch. Tester vẫn cần biết nguồn dữ liệu và lý do AI đưa ra đề xuất để có thể kiểm tra, điều chỉnh khi cần.
+- **Option chọn và đánh đổi:** Tester chọn **Option C** vì AI có thể tự động gom công việc và thiết lập nhắc nhở, giúp tiết kiệm thời gian hơn so với việc phải tự thực hiện từng bước ở Option A hoặc xác nhận từng đề xuất ở Option B. Đổi lại, tester mong muốn có thêm nguồn ghi chú, giải thích và quyền tùy chỉnh thời gian nhắc việc để kiểm soát kết quả.
+- **Counter-evidence:** Dù nhóm có thể giả định người dùng sẽ ưu tiên Option B để giữ quyền xác nhận trước khi lưu, tester lại chọn Option C vì sự tiện lợi và tự động hóa. Tuy nhiên, tester vẫn yêu cầu hiển thị nguồn ghi chú và cho phép tùy chỉnh giờ nhắc. Đây là bằng chứng cho thấy nhu cầu tự động hóa và nhu cầu kiểm soát vẫn có thể tồn tại đồng thời. Kết quả mới ghi nhận từ một tester nên chưa thể đại diện cho đa số người dùng.
 
-**Phiên 3 — chỉ điền nếu nhóm có thêm tester · Thứ tự: C → A → B**
 
 ### 5.2 Bảng tổng hợp các phiên
 
-| Nội dung | Phiên 1 (Dương) | Phiên 2 (Thảo) | Phiên 3 | Pattern / Điểm đối lập |
-|---|---|---|---|---|
-| First Action | | | | |
-| Major Breakdown | | | | |
-| Evidence đọc hay bỏ qua | | | | |
-| Control Taken | | | | |
-| Selected Option | Option … | Option … | | |
-| Key Trade-off | | | | |
+| Nội dung | Phiên 1 (Dương) | Phiên 2 (Thảo) | Pattern / Điểm đối lập |
+|---|---|---|---|
+| First Action | | Đọc và xem qua cả 3 phương án B, C, A trước khi tương tác. | Tester chủ động tìm hiểu các phương án trước khi lựa chọn. |
+| Major Breakdown | | Không hài lòng với khung giờ nhắc việc cố định, muốn tự chọn thời gian cụ thể. | Cá nhân hóa thời gian nhắc việc là điểm cần cải thiện. |
+| Evidence đọc hay bỏ qua | | Mở mục "Vì sao?" ở phương án B và C để kiểm tra ghi chú nguồn và lý do AI đề xuất. | Tester quan tâm đến bằng chứng và nguồn dữ liệu AI sử dụng, không chỉ kết quả đề xuất. |
+| Control Taken | | Kiểm tra nguồn ghi chú qua mục "Vì sao?", đồng thời mong muốn được chỉnh sửa thời gian nhắc việc. | Người dùng muốn có khả năng kiểm tra và điều chỉnh kết quả AI. |
+| Selected Option | Option … | **Option C** | |
+| Key Trade-off | | Chấp nhận AI tự động gom việc và đặt nhắc để tiết kiệm thời gian, đổi lại vẫn cần nguồn ghi chú minh bạch và quyền tùy chỉnh. | Ưu tiên tự động hóa nhưng không muốn mất quyền kiểm soát. |
 
 ### 5.3 Quyết định
 
