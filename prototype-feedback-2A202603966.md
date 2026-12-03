@@ -25,7 +25,9 @@ Thay vào đó, hãy trao cho người dùng một nhiệm vụ hướng đến 
 
 **Nhiệm vụ thử nghiệm:**
 
-> Trong tình huống bạn có 7 ghi chú công việc được tạo trong ngày hôm nay, hãy thử sử dụng từng phương án thiết kế để đảm bảo ngày mai và cả tuần tới không bỏ lỡ công việc nào, đồng thời xác định những việc cần bắt đầu từ ngày mai và thiết lập thời hạn, lịch nhắc phù hợp.
+> Trong tình huống này, bạn có 7 ghi chú công việc được tạo trong ngày hôm nay, hãy thử sử dụng từng phương án thiết kế để đảm bảo ngày mai và cả tuần tới không bỏ lỡ công việc nào, đồng thời xác định những việc cần bắt đầu từ ngày mai và thiết lập thời hạn, lịch nhắc phù hợp.
+>
+> Trong lúc dùng, bạn cứ **nói to** những gì đang nghĩ: bạn đang tìm gì, định bấm gì, thấy chỗ nào lạ. Mình sẽ chủ yếu ngồi quan sát và ghi chép, nên có thể mình sẽ không trả lời ngay khi bạn hỏi. Không có cách dùng nào là đúng hay sai cả."
 
 *Lưu ý: Áp dụng cùng một nhiệm vụ cho cả ba phương án A/B/C. Không hướng dẫn thao tác cụ thể để đảm bảo người dùng tự khám phá giao diện.*
 
@@ -35,7 +37,7 @@ Thay vào đó, hãy trao cho người dùng một nhiệm vụ hướng đến 
 
 *Mỗi thành viên trong nhóm bắt buộc phải tự tay hoàn thành một phiếu cho phiên kiểm thử do chính mình điều phối.*
 
-**Họ tên người phỏng vấn:** Vương Thu Thảo · **Tester / Bối cảnh:** Bạn Hiếu (Mã: 2A202603772)
+**Họ tên người phỏng vấn:** Vương Thu Thảo · **Tester / Bối cảnh:** Hiếu (Mã: 2A202603772)
 
 ### 2.1. Ghi nhận hành vi thực tế (Observation)
 

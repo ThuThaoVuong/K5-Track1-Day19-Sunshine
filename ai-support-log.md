@@ -15,6 +15,7 @@ Ghi lại toàn bộ quá trình nhóm sử dụng AI trong Lab 19, bao gồm c�
 | Claude | Nguyễn Ánh Dương | Rà soát độ đồng nhất giữa README, design sheet, prototype và các Feedback Note; soạn nháp group-feedback-synthesis và README mục 5 | Bản nháp synthesis ghi Next Change là "nhóm thống nhất" trong khi đó mới là đề xuất của AI — cần Thảo xác nhận. AI cũng chỉ ra README §5 có câu "Không kết luận kiểu 2/2 người chọn…", nên mục 5.3 ghi việc cả 2 tester chọn C kèm lý do hành vi, không biến thành kết luận. |
 | ChatGPT | Vương Thu Thảo | Dựng khung repo | Dựng chưa đúng các yêu cầu đề bài, nhóm phải tự sửa theo đúng khung mẫu đề bài cho|
 | Claude | Vương Thu Thảo | Viết HTML/CSS/JS cho prototype B, C và chạy kiểm thử tự động các luồng | Option B bị lỗi khi thêm ghi chú bị bỏ qua |
+| ChatGPT| Vương Thu Thảo| Tổng hợp feedback từ các tester, hệ thống hóa những vấn đề được ghi nhận trong quá trình kiểm thử; hỗ trợ soạn kịch bản dẫn dắt buổi kiểm thử prototype| AI đôi khi tổng hợp feedback còn chung chung, chưa phân biệt rõ nhận xét chủ quan và hành vi thực tế của tester. Nhóm phải đối chiếu lại ghi chép, bản ghi phỏng vấn và thao tác quan sát được để đảm bảo tính khách quan|
 
 
 ## Nguyên tắc sử dụng AI

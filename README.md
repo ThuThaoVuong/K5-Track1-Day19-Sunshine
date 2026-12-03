@@ -77,7 +77,7 @@ Human–AI Decision Table đầy đủ: [design sheet §3](three-option-design-s
 ### Vương Thu Thảo — 2A202603966
 - **Option phụ trách:** Option B; nửa "Cần bạn xem + độ chắc / ghi chú gốc" của Option C
 - **Đóng góp vào Human–AI Decision Table:** Trụ cột 2 (Role & Agency) và Trụ cột 3 (Evidence & Uncertainty) — việc có độ chắc Thấp thì Option C phải hỏi (đưa vào "Cần bạn xem"), không tự đặt nhắc
-- **Phần việc khác:** canned AI output, kịch bản test; dẫn Phiên 2 với P2 — …
+- **Phần việc khác:** canned AI output, kịch bản test; dẫn Phiên 2 với với tester Hiếu và viết [Feedback Note](prototype-feedback-2A202603966.md)
 - **Hỗ trợ đồng đội:** bấm thử chéo Option A và nửa C của Dương 
 
 ---
@@ -95,7 +95,7 @@ Human–AI Decision Table đầy đủ: [design sheet §3](three-option-design-s
 - **Option chọn và đánh đổi:** **Option C**, vì tiện: AI tự nhận việc từ nhiều dạng ghi chú và tự điền hạn nhắc. Minh không nêu mình chấp nhận hy sinh điều gì (ví dụ rủi ro AI đoán sai hạn).
 - **Counter-evidence:** Chưa ghi nhận. Không biết Minh có kiểm tra phần AI đoán không. Nếu Minh chọn C mà không mở "Vì sao?" lần nào, đó sẽ là dữ kiện trái với kỳ vọng "người dùng sẽ kiểm tra phần AI đoán".
 
-**Phiên 2 — Thảo dẫn · Tester: P2 (2A202603772) · Thứ tự: B → C → A**
+**Phiên 2 — Thảo dẫn · Tester: P2 Hiếu (2A202603772) · Thứ tự: B → C → A**
 - **Câu xác thực bối cảnh, tester trả lời:** Tester đã xem và đọc qua cả ba phương án trước khi đưa ra lựa chọn. Tester mong muốn AI có thể tự động gom công việc và thiết lập nhắc nhở để tiết kiệm thời gian, đồng thời vẫn cung cấp nguồn ghi chú để kiểm tra đề xuất.
 - **Observed:** Tester mở mục "Vì sao?" ở các phương án B và C để xem AI dựa vào ghi chú nào khi đề xuất công việc. Tester nhận thấy phương án B vẫn cần người dùng xem xét và xác nhận trước khi lưu, trong khi phương án C tự động thiết lập nhắc nhở. Tester góp ý khung giờ nhắc việc không nên cố định mà cần cho phép tự chọn thời gian cụ thể.
 - **Interpreted:** Tester ưu tiên sự tiện lợi và giảm thao tác thủ công. Tuy nhiên, việc AI tự động xử lý không đồng nghĩa với việc người dùng muốn AI hoạt động thiếu minh bạch. Tester vẫn cần biết nguồn dữ liệu và lý do AI đưa ra đề xuất để có thể kiểm tra, điều chỉnh khi cần.
@@ -146,6 +146,7 @@ Bản đầy đủ: [ai-support-log.md](ai-support-log.md) (Công cụ · Mục 
 | Claude | Nguyễn Ánh Dương | Rà soát độ đồng nhất giữa README, design sheet, prototype và các Feedback Note; soạn nháp group-feedback-synthesis và README mục 5 | Bản nháp synthesis ghi Next Change là "nhóm thống nhất" trong khi đó mới là đề xuất của AI — cần Thảo xác nhận. AI cũng chỉ ra README §5 có câu "Không kết luận kiểu 2/2 người chọn…", nên mục 5.3 ghi việc cả 2 tester chọn C kèm lý do hành vi, không biến thành kết luận. |
 | ChatGPT | Vương Thu Thảo | Dựng khung repo | Dựng chưa đúng các yêu cầu đề bài, nhóm phải tự sửa theo đúng khung mẫu đề bài cho|
 | Claude | Vương Thu Thảo | Viết HTML/CSS/JS cho prototype B, C và chạy kiểm thử tự động các luồng | Option B bị lỗi khi thêm ghi chú bị bỏ qua |
+| ChatGPT| Vương Thu Thảo| Tổng hợp feedback từ các tester, hệ thống hóa những vấn đề được ghi nhận trong quá trình kiểm thử; hỗ trợ soạn kịch bản dẫn dắt buổi kiểm thử prototype| AI đôi khi tổng hợp feedback còn chung chung, chưa phân biệt rõ nhận xét chủ quan và hành vi thực tế của tester. Nhóm phải đối chiếu lại ghi chép, bản ghi phỏng vấn và thao tác quan sát được để đảm bảo tính khách quan|
 
 ---
 
