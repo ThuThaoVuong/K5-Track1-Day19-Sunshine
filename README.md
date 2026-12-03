@@ -64,14 +64,14 @@ Human–AI Decision Table đầy đủ: [design sheet §3](three-option-design-s
 | Nửa Option C | Phần **AI tự làm**: 21:30 tự chạy, tự đặt nhắc cho việc khá chắc, thông báo tóm tắt, nút **Hoàn tác** / **Đổi ngày** | Phần **người giám sát**: hàng đợi "Cần bạn xem" cho việc mơ hồ, hiển thị độ chắc + trích ghi chú gốc, luồng xử lý từng việc |
 | Human–AI Decision Table | Trụ cột 1 — Expectation · Trụ cột 4 — Control & Recovery (cho cả A/B/C) | Trụ cột 2 — Role & Agency · Trụ cột 3 — Evidence & Uncertainty (cho cả A/B/C) |
 | Chung cho cả nhóm | 7 ghi chú mẫu (fixture), panel Shift+F, nút reset, bản gộp A → B → C | Canned AI output (câu "Vì sao", độ chắc), kịch bản test §5, câu hỏi so sánh |
-| Kiểm thử | Dẫn Phiên 1 với P1 (A → B → C), viết Feedback Note của mình | Dẫn Phiên 2 với P2 (B → C → A), viết Feedback Note của mình |
+| Kiểm thử | Dẫn Phiên 1 với Minh (A → B → C), viết Feedback Note của mình | Dẫn Phiên 2 với P2 (B → C → A), viết Feedback Note của mình |
 | Bấm thử chéo | Option B + nửa C của Thảo | Option A + nửa C của Dương |
 | Tổng hợp | README mục 3, đối chiếu Quality Gates | README mục 5.2–5.3 (pattern, Next Change, Still Unproven) |
 
 ### Nguyễn Ánh Dương — 2A202604087
 - **Option phụ trách:** Option A; nửa "AI tự đặt nhắc + Hoàn tác / Đổi ngày" của Option C
 - **Đóng góp vào Human–AI Decision Table:** Trụ cột 1 (Expectation) và Trụ cột 4 (Control & Recovery) — thêm dòng "AI chỉ nhắc, không tự chuyển tiền" cho Option C; thêm nút **Khôi phục tất cả** đi kèm Hoàn tác tất cả
-- **Phần việc khác:** fixture 7 ghi chú, panel Shift+F, reset, bản gộp; dẫn Phiên 1 với P1 — …
+- **Phần việc khác:** fixture 7 ghi chú, panel Shift+F, reset, bản gộp; soạn kịch bản dẫn nhập và nhiệm vụ cho Phiên 1, dẫn Phiên 1 với tester Minh và viết [Feedback Note](prototype-feedback-2A202604087.md)
 - **Hỗ trợ đồng đội:** bấm thử chéo Option B và nửa C của Thảo 
 
 ### Vương Thu Thảo — 2A202603966
@@ -88,12 +88,12 @@ Human–AI Decision Table đầy đủ: [design sheet §3](three-option-design-s
 
 ### 5.1 Phiên do từng người dẫn
 
-**Phiên 1 — Dương dẫn · Tester: P1 · Thứ tự: A → B → C** · 
-- **Câu xác thực bối cảnh, tester trả lời:** …
-- **Observed:** …
-- **Interpreted:** …
-- **Option chọn và đánh đổi:** …
-- **Counter-evidence:** …
+**Phiên 1 — Dương dẫn · Tester: Minh · Thứ tự: A → B → C** · [Feedback Note](prototype-feedback-2A202604087.md)
+- **Câu xác thực bối cảnh, tester trả lời:** *Không ghi nhận được trong phiên*. Vì vậy chưa xác nhận được Minh thuộc đúng nhóm người dùng mục tiêu; lựa chọn của Minh chỉ dùng để tìm điểm gãy tương tác, không dùng để kết luận về giá trị sản phẩm.
+- **Observed:** Minh thử đủ 3 phương án theo thứ tự A → B → C, sau đó chọn Option C. Ý chính Minh nói *(người dẫn ghi lại, chưa phải nguyên văn)*: C là tiện nhất, AI đã nhắc được việc từ hình ảnh, chữ viết, tin nhắn…, kể cả hạn nhắc. Thao tác cụ thể trên màn hình (bấm gì đầu tiên, có mở "Vì sao?", có dùng Đổi ngày / Hoàn tác không) không ghi nhận được.
+- **Interpreted:** *(suy đoán của nhóm)* Với Minh, phần tốn công nhất là đọc lại ghi chú ở nhiều dạng và tự quy đổi chữ mơ hồ ("tối mai 9 giờ", "tuần này") thành ngày cụ thể. C bỏ được cả hai bước đó; A bắt làm hết bằng tay, B vẫn phải duyệt từng thẻ.
+- **Option chọn và đánh đổi:** **Option C**, vì tiện: AI tự nhận việc từ nhiều dạng ghi chú và tự điền hạn nhắc. Minh không nêu mình chấp nhận hy sinh điều gì (ví dụ rủi ro AI đoán sai hạn).
+- **Counter-evidence:** Chưa ghi nhận. Không biết Minh có kiểm tra phần AI đoán không. Nếu Minh chọn C mà không mở "Vì sao?" lần nào, đó sẽ là dữ kiện trái với kỳ vọng "người dùng sẽ kiểm tra phần AI đoán".
 
 **Phiên 2 — Thảo dẫn · Tester: P2 (2A202603772) · Thứ tự: B → C → A**
 - **Câu xác thực bối cảnh, tester trả lời:** Tester đã xem và đọc qua cả ba phương án trước khi đưa ra lựa chọn. Tester mong muốn AI có thể tự động gom công việc và thiết lập nhắc nhở để tiết kiệm thời gian, đồng thời vẫn cung cấp nguồn ghi chú để kiểm tra đề xuất.
@@ -107,18 +107,27 @@ Human–AI Decision Table đầy đủ: [design sheet §3](three-option-design-s
 
 | Nội dung | Phiên 1 (Dương) | Phiên 2 (Thảo) | Pattern / Điểm đối lập |
 |---|---|---|---|
-| First Action | | Đọc và xem qua cả 3 phương án B, C, A trước khi tương tác. | Tester chủ động tìm hiểu các phương án trước khi lựa chọn. |
-| Major Breakdown | | Không hài lòng với khung giờ nhắc việc cố định, muốn tự chọn thời gian cụ thể. | Cá nhân hóa thời gian nhắc việc là điểm cần cải thiện. |
-| Evidence đọc hay bỏ qua | | Mở mục "Vì sao?" ở phương án B và C để kiểm tra ghi chú nguồn và lý do AI đề xuất. | Tester quan tâm đến bằng chứng và nguồn dữ liệu AI sử dụng, không chỉ kết quả đề xuất. |
-| Control Taken | | Kiểm tra nguồn ghi chú qua mục "Vì sao?", đồng thời mong muốn được chỉnh sửa thời gian nhắc việc. | Người dùng muốn có khả năng kiểm tra và điều chỉnh kết quả AI. |
-| Selected Option | Option … | **Option C** | |
-| Key Trade-off | | Chấp nhận AI tự động gom việc và đặt nhắc để tiết kiệm thời gian, đổi lại vẫn cần nguồn ghi chú minh bạch và quyền tùy chỉnh. | Ưu tiên tự động hóa nhưng không muốn mất quyền kiểm soát. |
+| First Action | Không ghi nhận được | Đọc và xem qua cả 3 phương án B, C, A trước khi tương tác. | Tester chủ động tìm hiểu các phương án trước khi lựa chọn. |
+| Major Breakdown | Không ghi nhận được | Không hài lòng với khung giờ nhắc việc cố định, muốn tự chọn thời gian cụ thể. | Cá nhân hóa thời gian nhắc việc là điểm cần cải thiện. |
+| Evidence đọc hay bỏ qua | Không ghi nhận được (không rõ Minh có mở "Vì sao?" không) | Mở mục "Vì sao?" ở phương án B và C để kiểm tra ghi chú nguồn và lý do AI đề xuất. | Tester quan tâm đến bằng chứng và nguồn dữ liệu AI sử dụng, không chỉ kết quả đề xuất. |
+| Control Taken | Không ghi nhận được | Kiểm tra nguồn ghi chú qua mục "Vì sao?", đồng thời mong muốn được chỉnh sửa thời gian nhắc việc. | Người dùng muốn có khả năng kiểm tra và điều chỉnh kết quả AI. |
+| Selected Option | **Option C** | **Option C** | Cả 2 tester chọn C, cùng lý do là AI làm thay phần gom việc và đoán hạn. |
+| Key Trade-off | Chọn C vì tiện: AI tự nhận việc từ ảnh, chữ, tin nhắn và tự điền hạn nhắc; không nêu điều chấp nhận hy sinh | Chấp nhận AI tự động gom việc và đặt nhắc để tiết kiệm thời gian, đổi lại vẫn cần nguồn ghi chú minh bạch và quyền tùy chỉnh. | Ưu tiên tự động hóa nhưng không muốn mất quyền kiểm soát. |
 
 ### 5.3 Quyết định
 
-- **Next Change duy nhất cho vòng sau:** …
-- **Dữ kiện từ buổi test dẫn tới quyết định này:** …
-- **Still Unproven:** …
+- **Hướng chọn:** Cả 2 tester (Minh, Hiếu) đều chọn **Option C**, nên vòng sau nhóm tiếp tục phát triển C. Lý do chung của cả hai là AI làm thay phần tốn công nhất: gom việc từ nhiều dạng ghi chú và đoán hạn. Riêng Hiếu đặt điều kiện là phải thấy được nguồn và sửa được.
+- **Next Change duy nhất cho vòng sau:** Ở Option C, hiện thẳng trên từng thẻ việc đã đặt nhắc phần trích ghi chú gốc (tô vàng cụm ngày giờ AI dựa vào) và dòng "Vì sao". Với việc có độ chắc Trung bình thì hiện thêm ngày thay thế kèm nút chọn nhanh, không cần bấm "Vì sao?" mới thấy.
+- **Dữ kiện từ buổi test dẫn tới quyết định này:**
+  - Minh chọn C vì AI nhận được việc từ hình ảnh, chữ viết, tin nhắn, kể cả hạn nhắc. Hiếu: "Mình muốn AI tự động gom các công việc và đặt nhắc luôn cho mình, chứ nếu phải tự làm từng bước thì hơi mất thời gian."
+  - Hiếu đã mở "Vì sao?" ở B và C mà vẫn yêu cầu thêm nguồn: "mình vẫn muốn biết AI dựa vào ghi chú nào để đưa ra đề xuất, có thêm nguồn để mình kiểm tra thì tốt hơn". Nguồn đang để sau một nút bấm là chưa đủ thấy.
+  - C là phương án dễ bị tin luôn nhất, mà prototype hiện để ngày thay thế của lab 5 ("Cũng có thể bạn muốn nộp tối Thứ Năm") sau nút "Vì sao?".
+  - Ứng viên cho vòng sau, chưa chọn lần này: cho người dùng tự chọn giờ nhắc (Hiếu nêu ở cả 3 phương án, nhưng mới có 1 người nói).
+- **Still Unproven:**
+  - Khi AI đoán sai một hạn (ví dụ lab 5 thật ra phải nộp tối Thứ Năm), người dùng ở C có phát hiện và tự sửa được không? Chưa phiên nào cho tester gặp lỗi như vậy.
+  - Người dùng có còn chọn C sau khi gặp một lần AI đoán sai không, hay quay về B để được duyệt trước?
+  - Minh có kiểm tra phần AI đoán không: không ghi nhận được, nên ẩn số "người dùng có kiểm tra phần AI đoán không" mới có 1 phiên trả lời.
+  - Mới có 2 tester; với Minh còn chưa xác nhận được bối cảnh thực tế. Nhóm không coi việc 2/2 người chọn C là bằng chứng C phù hợp với đa số người dùng.
 
 > Không kết luận kiểu "2/2 người chọn B". Ghi lý do hành vi đằng sau lựa chọn và điều cần thử tiếp.
 
@@ -130,10 +139,11 @@ Bản đầy đủ: [ai-support-log.md](ai-support-log.md) (Công cụ · Mục 
 
 | Công cụ | Ai dùng | AI hỗ trợ hiệu quả ở khâu nào | Sai sót của AI nhóm đã tự sửa |
 |---|---|---|---|
-| Claude | Nguyễn Ánh Dương | Rà soát repo Day 17: chỉ ra Problem Hypothesis chưa cập nhật sang Pain B, lỗi đặt tên P1/P2/P01, ghi nhầm mã người phỏng vấn | … |
-| Claude | Nguyễn Ánh Dương | Gợi ý 3 cơ chế Người – AI từ Parking Lot; soạn nháp design sheet Chặng 1–3, 5 | … *(câu chữ, quyết định Act/Ask nhóm đã đổi)* |
-| Claude | Nguyễn Ánh Dương | Sinh 7 ghi chú mẫu và canned AI output ("Vì sao", độ chắc) | … |
-| Claude | Nguyễn Ánh Dương | Viết HTML/CSS/JS cho prototype A, C và chạy kiểm thử tự động các luồng | Bản đầu có lỗi: Option A hiện giờ do AI đoán dù A "không có AI"; C chỉ Hoàn tác được, chưa Đổi ngày. Đã phát hiện khi rà luồng và sửa. |
+| Claude | Nguyễn Ánh Dương | Gợi ý 3 cơ chế Người – AI từ Parking Lot; soạn nháp design sheet Chặng 1–3, 5 | Khi rà chéo design sheet với prototype, phát hiện bản nháp AI viết có chỗ không đúng thực tế: bảng Cost of Failure (§3.2) nói ở C người dùng sẽ thấy dòng "Cũng có thể bạn muốn nộp tối Thứ Năm", nhưng prototype chỉ hiện dòng này khi bấm "Vì sao?"; §4.1 và README nói có file `option-*.html` trong thư mục `prototype/` nhưng repo không có thư mục này. *Đã phát hiện, chưa sửa.* |
+| Claude | Nguyễn Ánh Dương | Sinh 7 ghi chú mẫu và canned AI output ("Vì sao", độ chắc) | Canned output ở design sheet §4.2 ghi việc "check code" là "Không đoán được", nhưng prototype B lại hiện "Không hạn" — hai nghĩa khác nhau, tester có thể tưởng việc không gấp. *Đã phát hiện khi rà chéo, chưa sửa trong prototype.* |
+| Claude | Nguyễn Ánh Dương | Viết HTML/CSS/JS cho prototype A, C và chạy kiểm thử tự động các luồng | Bản đầu có lỗi: Option A hiện giờ do AI đoán dù A "không có AI"; C chỉ Hoàn tác được, chưa Đổi ngày. Đã phát hiện khi rà luồng và sửa. Sau đó vẫn còn: panel Shift+F của C thiếu "Đổi ngày" so với design sheet §4.5; design sheet §4.3 ghi "không còn lỗi" dù còn các chỗ lệch này. *Chưa sửa.* |
+| Claude | Nguyễn Ánh Dương | Soạn kịch bản dẫn nhập, câu hỏi bối cảnh, nhiệm vụ và khung quan sát cho Feedback Note Phiên 1; viết phụ lục "Đánh giá chuyên gia" (§5 của Feedback Note) | AI không điền thay hành vi và câu trả lời của tester khi được yêu cầu, nên các ô thiếu dữ liệu được ghi "Không ghi nhận được trong phiên". Phụ lục đánh giá chuyên gia được tách riêng và ghi rõ không phải dữ liệu tester. |
+| Claude | Nguyễn Ánh Dương | Rà soát độ đồng nhất giữa README, design sheet, prototype và các Feedback Note; soạn nháp group-feedback-synthesis và README mục 5 | Bản nháp synthesis ghi Next Change là "nhóm thống nhất" trong khi đó mới là đề xuất của AI — cần Thảo xác nhận. AI cũng chỉ ra README §5 có câu "Không kết luận kiểu 2/2 người chọn…", nên mục 5.3 ghi việc cả 2 tester chọn C kèm lý do hành vi, không biến thành kết luận. |
 | ChatGPT | Vương Thu Thảo | Dựng khung repo | Dựng chưa đúng các yêu cầu đề bài, nhóm phải tự sửa theo đúng khung mẫu đề bài cho|
 | Claude | Vương Thu Thảo | Viết HTML/CSS/JS cho prototype B, C và chạy kiểm thử tự động các luồng | Option B bị lỗi khi thêm ghi chú bị bỏ qua |
 
